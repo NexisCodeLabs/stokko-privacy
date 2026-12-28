@@ -532,14 +532,10 @@
     transition:transform .6s cubic-bezier(.2,.8,.2,1);
   }
   .game-card:hover .game-banner img{transform:scale(1.04);}
-  .game-banner .badge-live{
-    position:absolute;top:14px;left:14px;
-    font-size:.66rem;padding:5px 11px;
-    backdrop-filter:blur(8px);
-    background:rgba(8,8,10,.72);
-  }
-  [data-theme="light"] .game-banner .badge-live{
-    background:rgba(255,255,255,.9);
+  .game-body .badge-live{
+    align-self:flex-start;
+    font-size:.66rem;padding:4px 10px;
+    margin-bottom:14px;
   }
   .game-body{padding:24px 24px 26px;display:flex;flex-direction:column;flex:1;}
   .game-head{display:flex;align-items:center;gap:14px;margin-bottom:14px;}
